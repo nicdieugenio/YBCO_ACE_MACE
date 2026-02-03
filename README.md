@@ -16,7 +16,7 @@ Overall, we recommend that smaller-scale studies focused on thermodynamic proper
 
 # References
 
-If you use these potentials, please cite our paper:
+If you use these potentials, please cite our papers:
 
 ```
 @misc{dieugenio2025machinelearnedinteratomicpotentialsstructural,
@@ -27,6 +27,16 @@ If you use these potentials, please cite our paper:
       archivePrefix={arXiv},
       primaryClass={cond-mat.supr-con},
       url={https://arxiv.org/abs/2511.22592}, 
+}
+
+@misc{dickson2026insightsradiationdamageyba2cu3o7delta,
+      title={Insights Into Radiation Damage in YBa$_2$Cu$_3$O$_{7-\delta}$ From Machine-Learned Interatomic Potentials}, 
+      author={Ashley Dickson and Niccolò Di Eugenio and Federico Ledda and Daniele Torsello and Francesco Laviano and Flyura Djurabekova and Jesper Byggmästar and Mark R. Gilbert and Duc Nguyen-Manh and Erik Gallo and Antonio Trotta and Davide Gambino and Samuel T. Murphy},
+      year={2026},
+      eprint={2512.24430},
+      archivePrefix={arXiv},
+      primaryClass={cond-mat.supr-con},
+      url={https://arxiv.org/abs/2512.24430}, 
 }
 ```
 
